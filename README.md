@@ -1,7 +1,6 @@
 # Codepeech Products API
 
-A RESTful API for managing products, built with **Node.js** and **Express** as part of the **Codepeech Full-Stack Developer Bootcamp** (Day 2: Web Fundamentals practical).
-
+A RESTful API for managing products, built with **Node.js** and **Express** as part of the **Codepeech Full-Stack Developer Bootcamp** .
 The API supports full CRUD operations, validates incoming data, and returns the correct HTTP status code for every outcome. Every endpoint was tested manually in Postman, and the results are documented below.
 
 ---
